@@ -1,0 +1,9 @@
+.task-list {
+  list-style: none;
+}
+
+.empty {
+  text-align: center;
+  color: #aaa;
+  padding: 20px 0;
+}
